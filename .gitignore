@@ -1,0 +1,24 @@
+# Unreal Engine standard ignores
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+# Ignore project-specific user settings
+*.suo
+*.user
+*.userprefs
+*.sln
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+# Ignore backup files
+*.tmp
+*.bak
+*.backup
+# Ignore macOS files
+.DS_Store
+# Ignore plugin intermediates
+Plugins/*/Intermediate/
+Plugins/*/Saved/
